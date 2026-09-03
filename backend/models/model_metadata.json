@@ -1,0 +1,30 @@
+{
+    "best_model_name": "LogisticRegression",
+    "metrics": {
+        "accuracy": 0.9166666666666666,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1_score": 0.8888888888888888,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "training_time_sec": 0.06645488739013672
+    },
+    "feature_names": [
+        "price",
+        "average_rating",
+        "review_count",
+        "brand_popularity",
+        "avg_brand_rating",
+        "category_popularity",
+        "avg_category_rating",
+        "review_length",
+        "word_count",
+        "helpful_ratio",
+        "sentiment_score",
+        "brand_match",
+        "category_match",
+        "rating_deviation"
+    ],
+    "timestamp": 1782453344.6594598,
+    "date": "2026-06-26 11:25:44"
+}

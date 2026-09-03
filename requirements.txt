@@ -1,0 +1,24 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+django>=5.0
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+django-environ
+psycopg2-binary
+celery
+redis
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+catboost
+torch
+sentence-transformers
+faiss-cpu
+shap
+mlflow
+nltk
+beautifulsoup4
+spacy
+clean-text
